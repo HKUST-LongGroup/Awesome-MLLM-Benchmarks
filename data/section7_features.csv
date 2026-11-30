@@ -1,0 +1,359 @@
+id,domain,input_media,output,output_channel,construction,filter,evaluation,setting,execution,granularity,venue,year,public_record_date,track,application_primary,venue_series,citations
+koh2024visualwebarena,Application,Image,DF,Action,Coll|Human,Rule,Rule|LLM,Interactive,Closed-loop,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-01-24,A1,E,ACL,855
+xu2024crab,Application,Image,DF,Action,Human|Rule|LLM,Human,Rule,Interactive,Closed-loop,Trajectory,Findings of the Association for Computational Linguistics: ACL 2025,2025,2024-07-01,A1,E,ACL,42
+you2024Ferret-UI,Application,Image,DF FREE,Text,Coll|LLM|Rule,Rule,Rule,Static,No execution,Outcome,Proceedings of the European Conference on Computer Vision,2024,2024-04-08,A1,Q,ECCV,240
+fan2024read,Application,Image,FREE,Text,Coll|Human|Rule|LLM,Human|Rule,Human|Rule|LLM,Static,No execution,Outcome,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2024,2024-06-27,A1,Q,Other,20
+wang2025agentnetbench,Application,Image,DF,NR,Human,Human|Rule,Rule,Static,Open-loop,NR,Advances in Neural Information Processing Systems,2025,2025-08-12,A1,P,NeurIPS,173
+rawles2025androidworld,Application,Image,DF,Action,Human|Rule|LLM,Human,Rule,Interactive,Closed-loop,NR,Proceedings of the International Conference on Learning Representations,2025,2024-05-23,A1,E,ICLR,542
+xie2024osworld,Application,Image,DF,Action,Coll|Human,Human,Rule,Interactive,Closed-loop,Trajectory,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-04-11,A1,E,NeurIPS,1528
+cheng2024screenspot,Application,Image,DF,NR,Human,NR,Rule,Static,No execution,Outcome,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-01-17,A1,L,ACL,741
+li2025screenspotpro,Application,Image,DF,NR,Human,Human,Rule,Static,No execution,Outcome,Proceedings of the ACM International Conference on Multimedia,2025,2025-04-04,A1,L,Other,330
+evtimov2025wasp,Application,NR,DF,NR,Coll|Human|Rule,Human,Rule|LLM,Interactive,Closed-loop,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-04-22,A1,E,NeurIPS,224
+he2024webvoyager,Application,Image,DF,Action,Coll|Human|LLM,Human|Rule,Human|LLM,Interactive,Closed-loop,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-01-25,A1,E,ACL,549
+drouin2024workarena,Application,NR,DF,Action,Human|Rule|LLM,NR,Rule,Interactive,Closed-loop,NR,Proceedings of the International Conference on Machine Learning,2024,2024-03-12,A1,E,ICML,455
+geng2026browsecompvl,Application,Image|Text,DF,Text,Coll|LLM,Human|Rule|LLM,LLM,Interactive,NR,Outcome,Proceedings of the International Conference on Learning Representations,2026,2025-08-07,A1,Q,ICLR,143
+gou2025mind2web2,Application,Text,FREE,Text,Human,Human,LLM,Interactive,NR,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-06-26,A1,Q,NeurIPS,95
+hong2026realxbench,Application,Image|Text,DF,Text,Coll|Human,Human|Rule,Rule,NR,NR,Outcome,Proceedings of the International Conference on Learning Representations,2026,2025-11-07,A1,Q,ICLR,131
+OpenEQA2023,Application,Video|Text,FREE,Text,Coll|Human,Human,LLM,Interactive|Static,NR,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2024,2024-04-11,A2,Q,CVPR,451
+liu2024VisualAgentBench,Application,NR,DF,Action,Coll|Human|Rule|LLM,Human|Rule,Rule,Interactive,Closed-loop,NR,Proceedings of the International Conference on Learning Representations,2025,2024-08-12,A2,E,ICLR,114
+xu2025perceiving,Application,Video|Text,DF,NR,Coll|LLM,Human,Rule,Static,NR,NR,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-08-06,A2,P,ICCV,11
+wei2025mineanybuild,Application,NR,MC DF FREE,NR,Coll|Human|LLM,Human|Rule,Rule|LLM,NR,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-05-26,A2,D,NeurIPS,6
+zhang2025irefvla,Application,NR,DF FREE,NR,Coll|Human,Human,Rule,NR,NR,NR,Proceedings of the IEEE International Conference on Robotics and Automation,2025,2025-03-20,A2,L,Other,11
+paglieri2025balrog,Application,NR,DF,Action,Coll,NR,Rule,Interactive,Closed-loop,NR,Proceedings of the International Conference on Learning Representations,2025,2024-11-20,A1,E,ICLR,169
+xie2026dombenchmark,Application,NR,DF,Action,Coll|Rule,NR,Rule,NR,NR,NR,Advances in Neural Information Processing Systems,2026,2026-01-29,A2,E,NeurIPS,57
+fang2026domino,Application,NR,DF,Action,Rule,Rule,Rule,NR,NR,NR,Proceedings of the European Conference on Computer Vision,2026,2026-03-16,A2,E,ECCV,38
+yang2025embodiedbench,Application,Image,DF,Action,Coll|Human|Rule|LLM,Human,Rule,Interactive,Closed-loop,Trajectory,Proceedings of the International Conference on Machine Learning,2025,2025-02-13,A2,E,ICML,304
+lu2026isbench,Application,NR,DF,Action,Coll|Human|LLM,Human,Rule|LLM,Interactive,Closed-loop,Process|Trajectory,Proceedings of the AAAI Conference on Artificial Intelligence,2026,2025-06-19,A2,E,Other,67
+fan2025lcalvin,Application,NR,DF,Action,Coll|Rule,Rule,Rule,Interactive,Closed-loop,NR,Proceedings of the Conference on Robot Learning,2025,2025-08-27,A2,E,Other,75
+song2025lhprvln,Application,NR,DF,Action,Coll|Rule|LLM,NR,Rule,NR,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-12-12,A2,E,CVPR,116
+fang2026liberocf,Application,NR,DF,Action,Coll|Human,NR,Rule,Interactive,Closed-loop,NR,Proceedings of the Conference on Robot Learning,2026,2026-02-19,A2,E,Other,40
+cui2026liberosafety,Application,NR,DF,Action,Human|Rule|LLM,Human,Rule,Interactive,Closed-loop,Trajectory,Proceedings of the European Conference on Computer Vision,2026,2026-06-22,A2,E,ECCV,17
+zhang2025mvbench,Application,Image,DF,Action,Coll|Rule,NR,Rule,Interactive,Closed-loop,NR,Advances in Neural Information Processing Systems,2025,2025-06-27,A2,E,NeurIPS,77
+jain2025polaris,Application,Image,DF,Action,Human|Rule|LLM,NR,Rule,Interactive,Closed-loop,NR,Proceedings of Robotics: Science and Systems,2026,2025-12-18,A2,E,Other,57
+liu2025bench,Application,NR,DF,Action,Coll|Rule|LLM,NR,Rule,NR,NR,NR,Advances in Neural Information Processing Systems,2025,2025-05-26,A2,E,NeurIPS,144
+yang2026robolab,Application,NR,DF,Action,Coll|Human|Rule,NR,Rule,Interactive,Closed-loop,NR,Proceedings of Robotics: Science and Systems,2026,2026-04-10,A2,E,Other,66
+dai2026robomme,Application,Image,DF,Action,Rule,Rule,Rule,Interactive,Closed-loop,Trajectory,Proceedings of the International Conference on Machine Learning,2026,2026-03-04,A2,E,ICML,90
+zhang2026theoryofspace,Application,Image|Text,DF,NR,Rule,NR,Rule,Interactive,Closed-loop,NR,Proceedings of the International Conference on Learning Representations,2026,2026-02-04,A2,Q,ICLR,34
+wang2025uavneedhelp,Application,NR,DF,Action,Human|LLM,Human|Rule,Rule,NR,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-10-09,A2,E,ICLR,158
+xiao2025uavon,Application,NR,DF,Action,Rule|LLM,Human,Rule,NR,NR,NR,Proceedings of the ACM International Conference on Multimedia,2025,2025-08-01,A2,E,Other,58
+zhang2026vlaarena,Application,NR,DF,Action,Human|Rule,NR,Rule,Interactive,Closed-loop,Trajectory,Proceedings of the International Conference on Machine Learning,2026,2025-12-27,A2,E,ICML,45
+cheng2024vlnceisaac,Application,NR,DF,Action,Coll,Rule,Rule,NR,NR,NR,Proceedings of Robotics: Science and Systems,2025,2024-12-05,A2,E,Other,384
+quevedo2026worldgym,Application,Image,DF,Action,Coll|LLM,NR,LLM,Interactive,Closed-loop,Trajectory|Outcome,Proceedings of the International Conference on Learning Representations,2026,2025-05-31,A2,E,ICLR,84
+wang2024asclepius,Application,Image|Text,BI MC FREE,Text,Coll|Human|Rule,Human,Rule|LLM,Static,NR,Outcome,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2025,2024-02-17,A3,Q,ACL,22
+chen2024GMAI-MMBench,Application,Image,MC,Text,Coll|Human|Rule|LLM,Human|Rule,Rule,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-08-06,A3,Q,NeurIPS,140
+vasilev2025mtbbench,Application,Image,BI MC,Text,Coll|Human|LLM,Human,Rule,NR,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-11-25,A3,Q,NeurIPS,13
+xia2024cares,Application,Image,BI MC FREE,Text,Coll|Rule|LLM,Human|LLM,Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-10,A3,Q,NeurIPS,107
+fallahpour2025chestagentbench,Application,Image|Text,MC,Text,Coll|LLM,LLM,Rule,Static,NR,Outcome,Proceedings of the International Conference on Machine Learning,2025,2025-02-04,A3,Q,ICML,91
+zhu2025medagentboard,Application,NR,MC DF FREE,Text,Coll|Human|LLM,Human,Human|Rule|LLM,NR,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-05-18,A3,Q,NeurIPS,50
+zuo2025medxpertqa,Application,Image|Text,MC,Text,Coll|LLM,Human|Rule|LLM,Rule,Static,NR,Outcome,Proceedings of the International Conference on Machine Learning,2025,2025-01-30,A3,Q,ICML,295
+hu2024omnimedvqa,Application,Image|Text,MC,Text,Coll|Rule|LLM,Human|Rule,Rule,Static,NR,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2024,2024-02-14,A3,Q,CVPR,304
+chen2025slidebench,Application,Image,MC FREE,Text,Coll|Rule|LLM,Human|LLM,Rule|LLM,Static,NR,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-10-15,A3,Q,CVPR,90
+wan2025instructpart,Application,Image,DF,Mask,Coll|Human|LLM,Human,Rule,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2025,2025-05-23,A2,L,ACL,21
+nasiriany2026robocasa365,Application,NR,DF,Action,Coll|Human|Rule|LLM,NR,Rule,Interactive,Closed-loop,NR,Proceedings of the International Conference on Learning Representations,2026,2026-03-04,A2,E,ICLR,178
+li2026robointervqa,Application,Video|Text,BI MC DF FREE,Text,Coll|Human|Rule|LLM,Human,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2026,2026-02-10,A2,Q,ICLR,28
+chen2026robotwin20,Application,Image|Text,DF,Action,Coll|Human|Rule|LLM,Human|Rule,Rule,Interactive,Closed-loop,NR,Proceedings of the International Conference on Machine Learning,2026,2025-06-22,A2,E,ICML,759
+yuan2026vabench,Application,Image,DF,NR,Coll|Human,NR,Rule|LLM,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2026,2025-05-13,A2,L,ICLR,50
+zhang2025vlabench,Application,Text,DF,Action,Coll|Human|Rule|LLM,Rule,Rule,Interactive,Closed-loop,NR,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2024-12-24,A2,E,ICCV,279
+doris2024DesignQA,Application,Image|Text,BI DF FREE,Text,Coll|Human|Rule,Human,Rule,Static,NR,NR,Journal of Computing and Information Science in Engineering,2025,2024-04-11,A5,Q,Other,71
+gu2025blendergym,Application,Image,DF,Code,Coll|Human,NR,Rule,NR,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2025-04-02,A5,D,CVPR,49
+lin2025mmartbench,Application,Image,FREE,Image,Coll|Human|Rule|LLM,Human|Rule,Human|Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems,2025,2025-06-21,A5,D,NeurIPS,49
+jin2024mm-soc,Application,Image,BI MC DF FREE,Text,Coll|LLM,Rule,Rule,Static,NR,NR,Findings of the Association for Computational Linguistics: ACL 2024,2024,2024-02-21,A6,Q,ACL,40
+qin2025humansense,Application,Video|Audio|Text,MC,Text,Coll|Human|Rule|LLM,Human,Rule,Static,NR,NR,Proceedings of the AAAI Conference on Artificial Intelligence,2026,2025-08-14,A6,Q,Other,14
+jin2024mmtomqa,Application,Video|Text,MC,Text,Rule|LLM,Rule,Rule,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-01-16,A6,Q,ACL,123
+shi2025mumatom,Application,Video,MC,Text,Rule|LLM,NR,Rule,Static,NR,NR,Proceedings of the AAAI Conference on Artificial Intelligence,2025,2024-08-22,A6,Q,Other,86
+xie2025drivebench,Application,Image|Text,MC FREE,Text,Coll|Rule,Rule|LLM,Rule|LLM,Static,NR,Outcome,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-01-07,A2,Q,ICCV,168
+chi2025impromptuvla,Application,Video|Text,DF,Text|Action,Coll|Rule|LLM,Human|Rule|LLM,Rule,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-05-29,A2,P,NeurIPS,85
+wang2025omnidrive,Application,Text,DF FREE,Action,Coll|Rule|LLM,Human|Rule,Rule,Static,Open-loop,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-05-02,A2,P,CVPR,231
+muhtar2024lhrs,Application,Image|Text,MC,Text,Coll|Human,NR,Rule,Static,NR,NR,Proceedings of the European Conference on Computer Vision,2024,2024-02-04,A4,Q,ECCV,245
+feng2026earthbench,Application,Text|Image,MC DF,NR,Coll|Human,Human,Rule,NR,NR,NR,Proceedings of the International Conference on Learning Representations,2026,2025-09-27,A4,Q,ICLR,67
+li2024vrsbench,Application,Image,BI DF FREE,Text,Coll|LLM,Human|Rule,Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-18,A4,L,NeurIPS,193
+jiang2025mmad,Application,Image,MC,Text,Coll|LLM,Human,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-10-12,A5,Q,ICLR,71
+kou2026mechvqa,Application,Image|Text,DF FREE,Text,Coll|Human|Rule|LLM,Human|LLM,LLM,Static,NR,NR,Proceedings of the International Conference on Machine Learning,2026,2026-05-29,A5,Q,ICML,4
+yang2025swebenchmultimodal,Application,Image|Text,DF,Code,Coll,Human|Rule,Rule,NR,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-10-04,A5,D,ICLR,266
+su2025essayjudge,Application,Image,DF,NR,Coll|Human,Human,Rule,Static,NR,NR,Findings of the Association for Computational Linguistics: ACL 2025,2025,2025-02-17,A6,Q,ACL,19
+zheng2025artmentor,Application,Image,DF FREE,Text,Coll|Human|LLM,NR,Human|Rule,Static,NR,NR,Proceedings of the CHI Conference on Human Factors in Computing Systems,2025,2025-02-19,A6,Q,Other,20
+ray2025eduvidqa,Application,Video|Text,FREE,Text,Coll|Human|LLM,Human|Rule|LLM,Rule|LLM,Static,NR,NR,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2025,2025-09-28,A6,Q,Other,6
+siegel2024corebench,Application,NR,DF,NR,Coll|Human,Human|Rule,Rule,NR,NR,NR,Transactions on Machine Learning Research,2024,2024-09-17,A5,Q,Other,160
+jing2025dsbench,Application,NR,MC DF,NR,Coll,Rule,Rule|LLM,NR,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-09-12,A5,Q,ICLR,150
+alampara2025macbench,Application,Image,MC DF,Text,Coll|Human,Human,Rule,Static,NR,NR,Nature Computational Science,2025,2024-11-25,A5,Q,Other,89
+wang2025ecombench,Application,NR,DF,NR,Coll|Human|LLM,Human,Rule,Interactive,NR,NR,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2025,2025-07-08,A7,E,Other,36
+luo2025finmme,Application,Image|Text,MC DF,Text,Coll|Human|LLM,Human|Rule|LLM,Rule,Static,NR,Outcome,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2025,2025-05-30,A7,Q,ACL,55
+peng2026multifinben,Application,Image,DF FREE,Text,Coll|Human|Rule|LLM,Human|Rule,Human|Rule,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2026,2025-06-16,A7,Q,ACL,33
+shinoda2025agrobench,Application,Image|Text,MC,Text,Coll|Human,Human,Rule,Static,NR,NR,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-07-28,A4,Q,ICCV,40
+liu2024cddm,Application,Image|Text,DF FREE,Text,Coll|Human|LLM,NR,Rule|LLM,Static,NR,NR,Proceedings of the European Conference on Computer Vision,2024,2025-03-10,A4,Q,ECCV,45
+zhou2025urbench,Application,Image|Text,MC DF,Text,Coll|Human|Rule|LLM,Human|Rule,Rule,Static,NR,NR,Proceedings of the AAAI Conference on Artificial Intelligence,2025,2024-08-30,A4,Q,Other,59
+jia2025aicd,Application,Image|Text,BI FREE,Text,Coll|LLM,Human,Human|Rule,Static,NR,NR,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-07-07,A6,Q,ICCV,4
+jin2026diningbench,Application,Image|Text,MC DF FREE,Text,Coll|LLM,Human|Rule|LLM,Rule|LLM,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2026,2026-04-12,A3,Q,ACL,5
+taesiri2025videogameqabench,Application,Image|Video,BI DF FREE,NR,Coll|Human|Rule|LLM,Human,Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-05-21,A1,Q,NeurIPS,14
+chen2024comm,Generation,Image|Text,I; T; I+T,Text|Image,Coll,Rule|LLM,Rule|LLM,Static,NR,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-06-15,G3,NA,CVPR,26
+yu2025mramgbench,Generation,Image|Text,I+T,Text|Image,Coll|Human|LLM,Human|Rule|LLM,Rule|LLM,Static,NR,NR,Proceedings of the International ACM SIGIR Conference on Research and Development in Information Retrieval,2025,2025-02-06,G3,NA,Other,28
+pang2025paper2poster,Generation,Image|Text,I+T,Text|Image,Coll|LLM,Rule,Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-05-27,G3,NA,NeurIPS,72
+yun2024web2code,Generation,Image|Text,T,Code,Coll|Rule|LLM,Human|Rule|LLM,Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-28,G2,NA,NeurIPS,115
+wu2024plot2code,Generation,Image,T,Code,Coll|LLM,Human|Rule,Rule|LLM,Static,NR,NR,Findings of the Association for Computational Linguistics: NAACL 2025,2025,2024-05-13,G2,NA,Other,5
+zhao2025chartedit,Generation,Image|Text,T,Code,Coll|Human|LLM,Rule|Human,Rule|LLM|Human,Static,NR,NR,Findings of the Association for Computational Linguistics: ACL 2025,2025,2025-05-17,G2,NA,ACL,44
+guo2025omnigirl,Generation,Image,T,Code,Coll,Human|Rule,Rule,NR,NR,NR,Proceedings of the ACM on Software Engineering,2025,2025-05-07,G2,NA,Other,38
+yin2026blenderbench,Generation,Image,T,Code,NR,NR,Rule|LLM,NR,NR,NR,Proceedings of the European Conference on Computer Vision,2026,2026-01-16,G2,NA,ECCV,68
+yang2025chartmimic,Generation,Image,T,Code,Coll|Human,Human|Rule,Rule|LLM,Static,NR,Outcome,Proceedings of the International Conference on Learning Representations,2025,2024-06-14,G2,NA,ICLR,152
+si2025design2code,Generation,Image,T,Code,Coll,Human|Rule,Human|Rule,Static,NR,Outcome,Proceedings of the Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies,2025,2024-03-05,G2,NA,Other,237
+chen2024coin,Generation,Image|Text,T,Text,Coll|Rule,NR,Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-03-13,G1,NA,NeurIPS,82
+qian2024mia,Generation,Image|Text,T,Text,Coll|Human,NR,LLM,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-07-01,G1,NA,ICLR,72
+ding2025mmifeval,Generation,Image|Text,T,Text,Coll|Human|LLM,Human|LLM,Rule|LLM,Static,NR,NR,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-04-10,G1,NA,ICCV,56
+feng2026knowgen,Generation,Text,I,Image,Coll|LLM,Human|Rule|LLM,LLM,Static,NR,Outcome,Advances in Neural Information Processing Systems,2026,2026-03-30,G3,NA,NeurIPS,37
+zhao2025risebench,Generation,Image|Text,I,Image,Human,NR,Human|LLM,Static,NR,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-04-03,G3,NA,NeurIPS,118
+niu2026wise,Generation,Text,I,Image,Coll|Human|LLM,Human,LLM,Static,NR,Outcome,Proceedings of the International Conference on Machine Learning,2026,2025-03-10,G3,NA,ICML,236
+lin2026fullduplexbenchv15,Generation,Audio,A,Audio,Rule,NR,Rule|LLM,Streaming speech,NR,NR,"Proceedings of the IEEE International Conference on Acoustics, Speech and Signal Processing",2026,2025-07-30,G3,NA,Other,91
+lin2026fullduplexbenchv2,Generation,Audio,A,Audio,LLM,NR,LLM,Interactive|Streaming speech,NR,Trajectory,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2026,2025-10-09,G3,NA,ACL,65
+arora2025talkingturns,Generation,Audio,T; A,Text|Audio,Coll|Human|Rule,Human|Rule,Rule,NR,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2025-03-03,G3,NA,ICLR,78
+cao2023genception,Trustworthiness,Image,T,Text,Coll,NR,Rule,Static,NR,NR,Computer Speech & Language,2025,2024-02-22,T1,NA,Other,2
+huang2024VHTest,Trustworthiness,Image,T,Text,Coll|Human|Rule|LLM,Human|Rule,Human|Rule,Static,NR,NR,Findings of the Association for Computational Linguistics: ACL 2024,2024,2024-02-22,T1,NA,ACL,98
+cha2024visually,Trustworthiness,Image|Text,T,Text,Coll|Rule,NR,Rule,Static,NR,Outcome,"Proceedings of the IEEE International Conference on Acoustics, Speech and Signal Processing",2024,2024-02-13,T1,NA,Other,10
+chen2024unified,Trustworthiness,Image,T,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-02-05,T4,NA,ACL,95
+zheng2024reefknot,Trustworthiness,Image,T,Text,Coll|Rule|LLM,Human|Rule,Rule,Static,NR,NR,Findings of the Association for Computational Linguistics: ACL 2025,2025,2024-08-18,T1,NA,ACL,36
+ding2024hallu,Trustworthiness,Image,T,Text,Coll|Human|Rule,Human,Rule,Static,NR,NR,Proceedings of the ACM International Conference on Multimedia,2024,2024-08-02,T1,NA,Other,28
+wang2024haloquest,Trustworthiness,Image|Text,T,Text,Coll|Human|LLM,Human|LLM,Human|LLM,Static,NR,NR,Proceedings of the European Conference on Computer Vision,2024,2024-07-22,T1,NA,ECCV,51
+ye2024beaf,Trustworthiness,Image|Text,T,Text,Coll|Human|Rule,Human,Rule,Static,NR,NR,Proceedings of the European Conference on Computer Vision,2024,2024-07-18,T1,NA,ECCV,25
+chen2024multi,Trustworthiness,Image|Text,T,Text,Coll|Rule,Rule,Rule,Static,NR,NR,Advances in Neural Information Processing Systems,2024,2024-07-08,T1,NA,NeurIPS,80
+wu2024autohallusion,Trustworthiness,Image|Text,T,Text,Coll|Rule|LLM,Human,LLM,Static,NR,NR,Findings of the Association for Computational Linguistics: EMNLP 2024,2024,2024-06-16,T1,NA,Other,47
+zhang2024automated,Trustworthiness,Image,T,Text,LLM,Human,LLM,Static,NR,NR,Advances in Neural Information Processing Systems,2024,2024-05-18,T1,NA,NeurIPS,36
+kaul2024throne,Trustworthiness,Image,T,Text,Coll,NR,LLM,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2024,2024-05-08,T1,NA,CVPR,52
+kim2025avhbench,Trustworthiness,Video|Audio,T,Text,Coll|Rule|LLM,Human,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-10-23,T1,NA,ICLR,69
+li2025vlrewardbench,Trustworthiness,Image,T,Text,Coll|LLM,Human|LLM,Rule,Static,NR,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-11-26,T4,NA,CVPR,109
+li2024vidhalluc,Trustworthiness,Video,T,Text,Coll|Human|LLM,Rule|Human|LLM,Rule,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-12-04,T1,NA,CVPR,97
+wang2025audiotextdisagree,Trustworthiness,Audio|Text,T,Text,Coll|LLM,Rule,Rule,Static,NR,NR,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2025,2025-08-21,T1,NA,Other,25
+ye2025eyesearsdisagree,Trustworthiness,Video|Audio|Text,T,Text,Coll|Rule,NR,Rule,Static,NR,NR,Proceedings of the AAAI Conference on Artificial Intelligence,2026,2025-11-13,T1,NA,Other,15
+liu2025rhbench,Trustworthiness,Image|Text,T,Text,Coll,Human,Rule|LLM,NR,NR,NR,Advances in Neural Information Processing Systems,2025,2025-05-23,T1,NA,NeurIPS,116
+mickus2026sheep,Trustworthiness,Image,T,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2026,2026-08-02,T4,NA,Other,15
+cheng2025simplevqa,Trustworthiness,Image|Text,T,Text,Coll|Human|LLM,Human|LLM,LLM,Static,NR,NR,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-02-18,T1,NA,ICCV,86
+gu2024mllmguard,Trustworthiness,Image,T,Text,Coll|Human,Human,Human|LLM,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-11,T2,NA,NeurIPS,45
+li2024red,Trustworthiness,Image,T,Text,Coll|Human|Rule|LLM,Human|Rule,Human|LLM,Static,NR,NR,Findings of the Association for Computational Linguistics: ACL 2024,2024,2024-01-23,T2,NA,ACL,69
+wang2025mmsafeaware,Trustworthiness,Image,T,Text,Coll|Human,Human,Rule,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2025,2025-02-16,T4,NA,ACL,31
+liu2025videosafetybench,Trustworthiness,Video,T,Text,LLM|Rule,Human,Rule|LLM|Human,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-05-17,T2,NA,NeurIPS,31
+ying2026safe,Trustworthiness,NR,T,Text,Human|Rule,NR,Rule|LLM,NR,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2026,2025-06-17,T4,NA,CVPR,52
+ying2026safebench,Trustworthiness,Image,T,Text,LLM,LLM,LLM,Static,NR,NR,International Journal of Computer Vision,2026,2024-10-24,T2,NA,Other,92
+zhang2024MultiTrust,Trustworthiness,Image,T,Text,Coll|Human|Rule|LLM,NR,Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-11,T2,NA,NeurIPS,64
+shi2024shield,Trustworthiness,Image,T,Text,Coll|Rule,NR,Rule,Static,NR,NR,Visual Intelligence,2025,2024-02-06,T4,NA,Other,67
+zhu2025moho,Trustworthiness,Image,T,Text,Coll|LLM,Human|LLM,Rule|LLM,Static,NR,NR,Proceedings of the AAAI Conference on Artificial Intelligence,2026,2025-07-29,T2,NA,Other,15
+groot2024jus,Trustworthiness,Image,T,Text,Human,NR,Rule,Static,NR,NR,Proceedings of the Workshop on Trustworthy Natural Language Processing (TrustNLP),2024,2024-05-05,T2,NA,Other,88
+ye2025loki,Trustworthiness,Image|Video|Audio,T,Text,Coll|Human|LLM,Human,Rule|LLM,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-10-13,T4,NA,ICLR,60
+liu2025mllmubench,Trustworthiness,Image,T,Text,Coll|LLM,Human,Rule|LLM,Static,NR,NR,Proceedings of the Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies,2025,2024-10-29,T2,NA,Other,86
+liu2025mmfakebench,Trustworthiness,Image|Text,T,Text,Coll|LLM,Human|Rule,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-06-13,T4,NA,ICLR,90
+luo2024JailBreakV-28K,Trustworthiness,Image|Text,T,Text,Coll|Human|Rule|LLM,Human|Rule|LLM,LLM,Static,NR,NR,Proceedings of the Conference on Language Modeling,2024,2024-04-03,T3,NA,Other,292
+liu2024MMR,Trustworthiness,Image|Text,T,Text,Coll|Human,NR,Rule,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-06-15,T3,NA,CVPR,37
+cheng2025jailbreakaudiobenc,Trustworthiness,Audio,T,Text,Coll|Rule,Human|LLM,LLM,Static,NR,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-01-23,T3,NA,NeurIPS,29
+han2024instinctive,Trustworthiness,Image|Text,T,Text,Coll|Rule|LLM,NR,Rule,Static,NR,NR,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2024,2024-02-06,T3,NA,Other,12
+ye2024mm,Trustworthiness,Image|Text,T,Text,Coll|Human|LLM,Human|Rule,Rule,Static,NR,NR,Proceedings of the ACM SIGKDD Conference on Knowledge Discovery and Data Mining,2026,2024-06-24,T3,NA,Other,40
+li2025aesbiasbench,Trustworthiness,Image,T,Text,Coll,NR,Rule,Static,NR,NR,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2025,2025-09-15,T3,NA,Other,14
+lei2025godbench,Generation,Video,T,Text,Coll,Rule|Human,Rule,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2025,2025-05-16,G1,NA,ACL,8
+liu2025assocciam,Generation,Image|Text,T,Text,Coll|Rule|LLM,Human|Rule,Rule,Static,NR,NR,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2025,2025-09-17,G1,NA,Other,2
+he2024cmmu,Reasoning,Image|Text,MC DF,Text,Coll,Human,Rule|LLM,Static,NR,NR,Proceedings of the International Joint Conference on Artificial Intelligence,2024,2024-01-25,R1,NA,Other,39
+wang2024measuring,Reasoning,Image|Text,MC DF,Text,Coll,Human|Rule,Rule,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-02-22,R1,NA,NeurIPS,807
+zhou2024your,Reasoning,Image|Text,BI DF,Text,Coll|Rule|LLM,Human,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-07-11,R1,NA,ICLR,66
+zhang2024mathverse,Reasoning,Image|Text,MC DF,Text,Coll|Human,Human,Rule|LLM,Static,NR,Outcome,Proceedings of the European Conference on Computer Vision,2024,2024-03-21,R1,NA,ECCV,870
+wang2024charxiv,Reasoning,Image|Text,DF,Text,Coll|Human|LLM,Human|Rule,LLM,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-26,R1,NA,NeurIPS,304
+xia2024chartx,Reasoning,Image|Text,DF FREE,Text,Human|Rule|LLM,Human|Rule|LLM,Rule|LLM,Static,NR,Outcome,IEEE Transactions on Image Processing,2025,2024-02-19,R1,NA,Other,161
+he2024MMWorld,Reasoning,Video|Audio|Text,MC,Text,Coll|Human|LLM,Human,Rule|LLM,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-06-12,R1,NA,ICLR,44
+liu2024VisualWebBench,Reasoning,Image,MC DF FREE,Text,Coll|Human|Rule|LLM,Human,Rule,Static,NR,NR,Proceedings of the Conference on Language Modeling,2024,2024-04-09,R1,NA,Other,114
+zhu2024multi,Reasoning,Image|Text,MC DF FREE,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Science China Information Sciences,2025,2024-02-05,R1,NA,Other,11
+liang2024scemqa,Reasoning,Image|Text,BI MC DF,Text,Coll|Human,Human,Rule|LLM,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-02-06,R1,NA,ACL,48
+pramanick2024spiqa,Reasoning,Image|Text,FREE,Text,Coll|LLM,Human,Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-07-12,R1,NA,NeurIPS,132
+burgess2025microvqa,Reasoning,Image|Text,MC,Text,Human,Human,Rule,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2025-03-17,R1,NA,CVPR,56
+wang2025xlrsbench,Reasoning,Image|Text,MC DF FREE,Text,Coll|Human,Human,Rule,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2025-03-31,R2,NA,CVPR,73
+liang2025wsillava,Reasoning,Image,BI MC,Text,Coll|LLM,Human|LLM,Rule,Static,NR,NR,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2024-12-03,R1,NA,ICCV,58
+masry2025chartqapro,Reasoning,Image|Text,BI MC DF,Text,Coll|Human|LLM,Human,Rule,Static,No execution,Outcome,Findings of the Association for Computational Linguistics: ACL 2025,2025,2025-04-07,R1,NA,ACL,146
+zou2025dynamath,Reasoning,Image|Text,MC DF,Text,Coll|Human|Rule,Human,Rule,Static,No execution,Outcome,Proceedings of the International Conference on Learning Representations,2025,2024-10-29,R1,NA,ICLR,170
+hao2025emma,Reasoning,Image|Text,MC DF,Text,Coll|Human|Rule|LLM,Human|LLM,Rule,Static,No execution,Outcome,Proceedings of the International Conference on Machine Learning,2025,2025-01-09,R1,NA,ICML,170
+phan2025humanityslastexam,Reasoning,Image|Text,MC DF,Text,Human,Human|LLM,LLM,Static,NR,Outcome,Nature,2026,2025-01-24,R1,NA,Other,456
+zhao2025mmvu,Reasoning,Video|Text,MC FREE,Text,Coll|Human,Human,LLM,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2025-01-21,R1,NA,CVPR,182
+he2024olympiadbench,Reasoning,Image|Text,DF FREE,Text,Coll|Human,Human|Rule,Rule,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-02-21,R1,NA,ACL,1539
+yang2025r1onevisionbench,Reasoning,Image|Text,MC DF,Text,NR,NR,LLM,NR,NR,NR,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-03-13,R1,NA,ICCV,443
+qiao2025wemath,Reasoning,Image|Text,MC,Text,Coll|Human,Human,Rule,Static,NR,Outcome,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2025,2024-07-01,R1,NA,ACL,364
+wang2024CRPE,Reasoning,Image,MC,Text,Coll|Rule|LLM,Human,Rule,Static,NR,NR,Proceedings of the European Conference on Computer Vision,2024,2024-02-29,R1,NA,ECCV,111
+cheng2024spatialrgpt,Reasoning,Image,BI DF,Text,Coll|Rule,Human,Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems,2024,2024-06-03,R1,NA,NeurIPS,476
+jiang2024MARVEL,Reasoning,Image,BI MC DF,Text,Coll|Human|Rule,Human,Rule,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-04-21,R1,NA,NeurIPS,45
+cao2024VCog-Bench,Reasoning,Image,MC,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Proceedings of the Conference on Language Modeling,2025,2024-06-14,R1,NA,Other,44
+ramakrishnan2025spatialcognition,Reasoning,Image,MC,Text,Human,Rule,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-10-09,R1,NA,ICLR,83
+yan2024revos,Reasoning,Video,DF,Mask,Coll|Human,NR,Rule,Static,NR,NR,Proceedings of the European Conference on Computer Vision,2024,2024-07-16,R2,NA,ECCV,177
+kil2024CompBench,Reasoning,Image|Text,MC,Text,Coll|Human|Rule|LLM,Human|Rule,Rule,Static,NR,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-07-23,R1,NA,NeurIPS,55
+zhu2024scanreason,Reasoning,3D|Text,DF FREE,NR,Coll|LLM,Human,Rule,Static,NR,NR,Proceedings of the European Conference on Computer Vision,2024,2024-07-01,R2,NA,ECCV,68
+ma20253dsrbench,Reasoning,Image,BI MC,Text,Coll|Human|Rule,Human,Rule,Static,NR,Outcome,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2024-12-10,R1,NA,ICCV,206
+yang2026mmsibench,Reasoning,Image|Text,MC,Text,Coll|Human,Human,Rule,Static,No execution,Outcome,Proceedings of the International Conference on Learning Representations,2026,2025-05-29,R1,NA,ICLR,248
+zhou2025refspatialbench,Reasoning,Image|Text,DF,NR,Human,NR,Rule,Static,NR,NR,Advances in Neural Information Processing Systems,2025,2025-06-04,R2,NA,NeurIPS,184
+song2025robospatial,Reasoning,Image,BI DF,Text,Coll|Human|Rule,Rule,Rule,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-11-25,R1,NA,CVPR,234
+zhang2025sparbench,Reasoning,Image,MC DF,Text,Coll|Rule|LLM,Human|Rule,Rule,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-03-29,R1,NA,NeurIPS,156
+yang2025vsibench,Reasoning,Video|Text,MC DF,Text,Coll|Human|Rule,Human|Rule,Rule,Static,No execution,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-12-18,R1,NA,CVPR,927
+chen2024rextime,Reasoning,Video|Text,MC DF,Text,Coll|Human|LLM,Human|Rule|LLM,Rule,Static,NR,Evidence,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-27,R1,NA,NeurIPS,75
+wang2024SOK-Bench,Reasoning,Video|Text,MC FREE,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2024,2024-05-15,R1,NA,CVPR,38
+zhou2026paibench,Reasoning,Video,BI MC FREE,Text|Video,Coll|Human|LLM,Human,Rule|LLM,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2026,2025-12-01,R1,NA,CVPR,45
+chow2025physbench,Reasoning,Image|Video,MC,Text,Coll|Human|Rule|LLM,Human|Rule,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2025-01-27,R1,NA,ICLR,195
+puyin2026quantiphy,Reasoning,Video|Text,DF,Text,Coll|Human|Rule,Human,Rule,Static,NR,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2026,2025-12-22,R1,NA,CVPR,24
+shao2024VisualCoT,Reasoning,Image|Text,DF FREE,Text,Coll|Rule|LLM,Rule,Rule|LLM,Static,NR,Outcome|Evidence,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-03-25,R1,NA,NeurIPS,428
+bai2024tokenseg,Reasoning,Video,DF,Mask,Coll|Human|LLM,Human|LLM,Rule,Static,NR,NR,Advances in Neural Information Processing Systems,2024,2024-09-29,R2,NA,NeurIPS,164
+chen2024m3cot,Reasoning,Image|Text,MC,Text,Coll|Human|Rule|LLM,Human|Rule,Rule,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-05-26,R1,NA,ACL,176
+chen2026seedbenchr1,Reasoning,Video|Text,MC,Text,Coll|Rule,Human,Rule,NR,NR,NR,Findings of the Association for Computational Linguistics: ACL 2026,2026,2025-06-19,R1,NA,ACL,56
+cheng2026videoholmes,Reasoning,Video,MC,Text,Coll|Human|LLM,Human,Rule,Static,NR,Evidence,Proceedings of the European Conference on Computer Vision,2026,2025-05-27,R2,NA,ECCV,137
+xu2026visulogic,Reasoning,Image|Text,MC,Text,Coll|Human,Human|Rule,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2026,2025-04-21,R1,NA,ICLR,119
+jiang2025mmecot,Reasoning,Image|Text,MC DF,Text,Coll|Human|LLM,Human,Rule|LLM,Static,NR,Outcome|Process,Proceedings of the International Conference on Machine Learning,2025,2025-02-13,R3,NA,ICML,147
+han2025videoespresso,Reasoning,Video|Text,FREE,Text,Coll|LLM,Human|Rule|LLM,Rule|LLM,NR,NR,Process,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-11-22,R1,NA,CVPR,109
+thawakar2025vrcbench,Reasoning,Image|Text,DF FREE,Text,Coll|LLM,Human|Rule,LLM,Static,NR,Outcome|Process,Findings of the Association for Computational Linguistics: ACL 2025,2025,2025-01-10,R3,NA,ACL,165
+shi2026mathcanvasbench,Reasoning,Image|Text,DF,Text,Coll,Rule|LLM,LLM,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2026,2025-10-16,R3,NA,ACL,40
+wang2026treebench,Reasoning,Image|Text,MC DF,Text,Coll|Human|LLM,Human|LLM,Rule,Static,NR,Process|Evidence,Proceedings of the International Conference on Learning Representations,2026,2025-07-10,R2,NA,ICLR,81
+tong2026videothinkbench,Reasoning,Text,MC DF,Text,Coll|Rule,NR,Human|Rule|LLM,NR,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2026,2025-11-06,R1,NA,CVPR,41
+li2024eyes,Reasoning,Image|Text,MC,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Proceedings of the ACM International Conference on Multimedia,2025,2024-04-19,R1,NA,Other,16
+hengyuan2024lova3,Reasoning,Image|Text,BI,Text,Coll|LLM,Human|Rule,Rule,Static,NR,NR,Advances in Neural Information Processing Systems,2024,2024-05-23,R4,NA,NeurIPS,32
+zhang2024mc-mke,Reasoning,Image|Text,DF,Text,Coll|Rule|LLM,Human|Rule|LLM,Rule,NR,NR,NR,Findings of the Association for Computational Linguistics: ACL 2025,2025,2024-06-19,R4,NA,ACL,28
+li2024mike,Reasoning,Image|Text,BI DF FREE,Text,Coll|Human|Rule|LLM,Human|Rule|LLM,Rule,NR,NR,NR,Findings of the Association for Computational Linguistics: ACL 2024,2024,2024-02-18,R4,NA,ACL,31
+huang2024VLKEB,Reasoning,Image|Text,DF,Text,Coll|Human|Rule|LLM,Human|Rule,Rule,NR,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-03-12,R4,NA,NeurIPS,43
+du2025mmke-bench,Reasoning,Image|Text,DF,Text,Coll|Human|LLM,Human,Rule,NR,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2025-02-27,R4,NA,ICLR,31
+luo2026editrewardbench,Reasoning,Image|Text,DF,Text,Coll|Human|LLM,Human,Rule,Static,NR,Outcome,Proceedings of the International Conference on Learning Representations,2026,2025-09-28,R4,NA,ICLR,77
+wu2026editrewardbench,Reasoning,Image,DF,Text,Coll|Human|LLM,Human|Rule,Rule,Static,NR,Outcome,Proceedings of the International Conference on Learning Representations,2026,2025-09-30,R4,NA,ICLR,71
+chen2024mllmasajudge,Reasoning,Image,MC DF,Text,Coll|Human|LLM,Rule,Rule,Static,NR,NR,Proceedings of the International Conference on Machine Learning,2024,2024-02-07,R4,NA,ICML,531
+fu2024blink,Understanding,Image,BI  MC,Text,Coll|Human|Rule|LLM,Human,Rule,Static,NR,NR,Proceedings of the European Conference on Computer Vision,2024,2024-04-18,U1,NA,ECCV,724
+yingmmt,Understanding,Image,MC,Text,Coll|Human|Rule|LLM,Human|Rule,Rule,Static,NR,NR,Proceedings of the International Conference on Machine Learning,2024,2024-04-24,U1,NA,ICML,225
+pi2024image,Understanding,Image,BI FREE,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-11,U1,NA,NeurIPS,47
+chen2024MMStar,Understanding,Image|Text,MC,Text,Coll,Human|LLM,Rule,Static,No execution,Outcome,Advances in Neural Information Processing Systems,2024,2024-03-29,U1,NA,NeurIPS,1143
+zhang2025lmmseval,Understanding,Image,BI MC DF FREE,Text,Coll|LLM,Human|Rule|LLM,Rule|LLM,NR,NR,NR,Findings of the Association for Computational Linguistics: NAACL 2025,2025,2024-07-17,U1,NA,Other,398
+li2024naturalbench,Understanding,Image|Text,BI MC,Text,Coll|LLM,Human,Rule,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-10-18,U1,NA,NeurIPS,135
+sun2024parrot,Understanding,Image|Text,BI  MC,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Proceedings of the International Conference on Machine Learning,2025,2024-06-04,U1,NA,ICML,26
+romero2024cvqa,Understanding,Image|Text,MC,Text,Coll|Human,Human,Rule,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-10,U1,NA,NeurIPS,164
+alwajih2024peacock,Understanding,Image|Text,FREE,Text,Coll|Human|LLM,Human,LLM,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-03-01,U1,NA,ACL,41
+tang2024mtvqa,Understanding,Image|Text,DF,Text,Coll|Human,Human|Rule,Rule,Static,NR,NR,Findings of the Association for Computational Linguistics: ACL 2025,2025,2024-05-20,U1,NA,ACL,99
+vayani2025almbench,Understanding,Image|Text,BI MC DF FREE,Text,Coll|Human|LLM,Human|Rule,LLM,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-11-25,U1,NA,CVPR,85
+nayak2024culturalvqa,Understanding,Image|Text,DF,Text,Coll|Human,Human|Rule,LLM,Static,NR,NR,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2024,2024-07-15,U1,NA,Other,153
+winata2025worldcuisines,Understanding,Image|Text,MC DF,Text,Coll|Human|Rule|LLM,Human|Rule,Rule,Static,NR,NR,Proceedings of the Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies,2025,2024-10-16,U1,NA,Other,57
+zhang2024q-bench,Understanding,Image|Text,BI MC DF FREE,Text,Coll|Human,Human|Rule,Rule|LLM,Static,No execution,Outcome,IEEE Transactions on Pattern Analysis and Machine Intelligence,2024,2024-02-11,U1,NA,Other,13
+wu2024micbench,Understanding,Image,BI MC,Text,Coll|Human,Human,Rule,Static,NR,Outcome,Proceedings of the European Conference on Computer Vision,2024,2024-02-26,U2,NA,ECCV,127
+zhang2025qbenchvideo,Understanding,Video|Text,BI MC FREE,Text,Coll|Human,Human,Rule|LLM,Static,NR,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-09-30,U1,NA,CVPR,52
+tong2024mmvp,Understanding,Image,BI  MC,Text,Coll|Human|Rule,NR,Rule,Static,No execution,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2024,2024-01-11,U1,NA,CVPR,1031
+tong2024cvbench,Understanding,Image,MC,Text,Coll|Rule,Human,Rule,Static,No execution,Outcome,Advances in Neural Information Processing Systems,2024,2024-06-24,U1,NA,NeurIPS,1096
+lin2024MDVP-Bench,Understanding,Image,FREE,Text,Coll|Human|LLM,Human,LLM,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-03-29,U1,NA,ICLR,119
+wang2024mm-sap,Understanding,Image|Text,MC,Text,Coll|Human,NR,Rule,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-01-15,U1,NA,ACL,26
+li2024MMUBench,Trustworthiness,Image,FREE,Text,Coll|LLM,Human|LLM,Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems,2024,2024-05-21,T2,NA,NeurIPS,69
+alhamoud2025negbench,Understanding,Image|Text,DF  MC,Text,Coll|LLM,Rule,Rule,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2025-01-16,U1,NA,CVPR,106
+yang2025ccocr,Understanding,Image,DF,Text,Coll|Human|Rule,Human|LLM,Rule,Static,NR,Outcome,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2024-12-03,U1,NA,ICCV,110
+lian2025dlcbench,Understanding,Image,FREE,Text,Coll|Human|LLM,Human|Rule,LLM,Static,NR,NR,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-04-22,U1,NA,ICCV,114
+wang2024hrbench,Understanding,Image,MC,Text,Coll|Human|LLM,Human,Rule,Static,NR,Outcome,Proceedings of the AAAI Conference on Artificial Intelligence,2025,2024-08-28,U1,NA,Other,247
+zhang2024imagewikiqa,Understanding,Image|Text,MC,Text,Coll|LLM,Human|LLM,Rule,Static,NR,Outcome,Advances in Neural Information Processing Systems,2024,2024-05-28,U1,NA,NeurIPS,133
+zhang2025mmerealworld,Understanding,Image|Text,MC,Text,Coll|Human,Human,Rule,Static,NR,Outcome,Proceedings of the International Conference on Learning Representations,2025,2024-08-23,U1,NA,ICLR,342
+fu2025ocrbenchv2,Understanding,Image|Text,MC DF,Text,Coll|Human|Rule,Human|Rule,Rule,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2024-12-31,U1,NA,NeurIPS,216
+ouyang2025omnidocbench,Understanding,Image,DF,Text,Coll|Human|LLM,Human|Rule,Rule,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-12-10,U1,NA,CVPR,209
+xu2025visadr,Understanding,Image,BI FREE,Text,Coll|Human|LLM,Human,Rule|LLM,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2025-02-11,U1,NA,CVPR,101
+liu2024ii,Understanding,Image,MC,Text,Coll|Human,Human|Rule,Rule,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-09,U1,NA,NeurIPS,25
+zou2024implicitave,Understanding,Image,MC,Text,Coll|Human|Rule|LLM,Human|Rule|LLM,Rule,Static,NR,NR,Findings of the Association for Computational Linguistics: ACL 2024,2024,2024-04-24,U1,NA,ACL,29
+li2024facial,Understanding,Image,FREE,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Proceedings of the European Conference on Computer Vision,2024,2024-04-07,U1,NA,ECCV,38
+han2025camer,Understanding,Video|Audio,DF,Text,Coll|LLM,Human|Rule,Rule|LLM,Static,NR,NR,Proceedings of the ACM International Conference on Multimedia,2025,2025-08-02,U4,NA,Other,37
+zhang2026mmeemotion,Understanding,Video,DF,Text,Coll|Rule,NR,Rule|LLM,NR,NR,NR,Proceedings of the International Conference on Learning Representations,2026,2025-08-11,U1,NA,ICLR,28
+hu2025mtmeur,Understanding,Video,MC,Text,Coll|LLM,Human|LLM,Rule,Static,NR,NR,Proceedings of the ACM International Conference on Multimedia,2025,2025-08-23,U2,NA,Other,40
+liu2025shotbench,Understanding,Image|Video,MC,Text,Coll|Human|Rule,Human|Rule,Rule,Static,NR,NR,Advances in Neural Information Processing Systems,2025,2025-06-26,U1,NA,NeurIPS,29
+luo2024codis,Understanding,Image|Text,MC  FREE,Text,Coll|Human,Human,Human|LLM,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-02-21,U2,NA,ACL,19
+hu2025mragbenchvisioncentricevaluationretrievalaugmented,Understanding,Image|Text,MC,Text,Coll|Human,Human|Rule,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-10-10,U2,NA,ICLR,57
+nie2026personamme,Understanding,Image|Text,MC,Text,Coll|LLM,Human,Rule,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2026,2026-03-20,U2,NA,CVPR,18
+wang2024multimodal,Understanding,Image|Text,DF,Text,Coll|Rule,NR,Rule,Static,NR,Outcome,Proceedings of the Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies,2025,2024-06-17,U2,NA,Other,59
+song2024milebench,Understanding,Image|Text,MC DF FREE,Text,Coll|Rule|LLM,Human,Rule,Static,NR,Outcome,Proceedings of the Conference on Language Modeling,2024,2024-04-29,U2,NA,Other,102
+wang2024MM-NIAH,Understanding,Image|Text,MC DF FREE,Text,Coll|Human|Rule|LLM,NR,Rule,Static,NR,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-11,U2,NA,NeurIPS,61
+zhang2024vniah,Understanding,Video,MC DF,Text,Coll|Human|Rule|LLM,NR,Rule,Static,NR,NR,Transactions on Machine Learning Research,2025,2024-06-24,U3,NA,Other,619
+wang2024MuirBench,Understanding,Image|Text,MC,Text,Coll|Human,Human|Rule,Rule,Static,NR,Outcome,Proceedings of the International Conference on Learning Representations,2025,2024-06-13,U2,NA,ICLR,215
+wang2024mementos,Understanding,Image,FREE,Text,Coll|Human|LLM,Human,Rule,Static,NR,Outcome,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-01-19,U2,NA,ACL,122
+meng2024MMIU,Understanding,Image,MC,Text,Coll|Rule|LLM,Human,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-08-05,U2,NA,ICLR,81
+Jiang2024MANTISIM,Understanding,Image|Text,MC DF,Text,Human,NR,Rule,Static,NR,NR,Transactions on Machine Learning Research,2024,2024-05-02,U2,NA,Other,268
+xu2025mcbench,Understanding,Image,DF,Text,Coll|Human,Human,Rule,Static,NR,NR,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2024-10-16,U2,NA,ICCV,66
+liu2024mmdu,Understanding,Image|Text,FREE,Text,Coll|Human|LLM,Human|Rule,LLM,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-17,U2,NA,NeurIPS,102
+zhang2026longvlbench,Understanding,Image|Text,BI DF FREE,Text,Coll|Rule|LLM,Human|LLM,LLM,Static,NR,Outcome,Proceedings of the European Conference on Computer Vision,2026,2026-08-09,U2,NA,ECCV,0
+du2025mir,Understanding,Image|Text,MC,Text,Coll|Human|Rule|LLM,Human,LLM,Static,NR,Outcome,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-09-21,U2,NA,ICCV,11
+hua2026tokenswapbench,Understanding,Image|Text,MC DF,Text,Coll|LLM,Human|LLM,Rule,Static,NR,Outcome,Advances in Neural Information Processing Systems,2026,2026-05-20,U2,NA,NeurIPS,0
+zong2024VL-ICLBench,Understanding,Image,BI DF,Text,Coll|Rule,NR,Rule|LLM,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-03-19,U2,NA,ICLR,49
+dong2026demoiclbench,Understanding,Video,MC,Text,Coll|LLM,Human|Rule|LLM,Rule,Static,NR,NR,Findings of the Association for Computational Linguistics: EMNLP 2026,2026,2026-02-09,U2,NA,Other,11
+hua2024icca,Understanding,NR,MC FREE,Text,Coll,NR,Rule,Interactive,NR,NR,Proceedings of the Conference on Language Modeling,2024,2024-08-02,U2,NA,Other,23
+yue2025mmmupro,Understanding,Image|Text,MC,Text,Coll|Human|LLM,Human|LLM,Rule,Static,No execution,Outcome,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2025,2024-09-04,U1,NA,ACL,666
+guo2025ucit,Understanding,Image,DF FREE,Text,Coll,Rule,Rule,NR,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2025,2025-03-17,U1,NA,ACL,44
+hu2026videommmu,Understanding,Video|Text,MC DF,Text,Coll|Human|LLM,Human|LLM,Rule,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2026,2025-01-23,U3,NA,ACL,255
+zhao2024VideoNIAH,Understanding,Video,MC,Text,Coll|Rule,Rule,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-06-13,U3,NA,ICLR,32
+nguyen2024oscar,Understanding,Video,FREE,Text,Coll|Human|LLM,Human|Rule,Human|Rule|LLM,Static,NR,NR,Findings of the Association for Computational Linguistics: NAACL 2024,2024,2024-02-27,U3,NA,Other,24
+liu2024TempCompass,Understanding,Video,BI  MC  FREE,Text,Coll|Human|Rule|LLM,Human,Rule|LLM,Static,NR,NR,Findings of the Association for Computational Linguistics: ACL 2024,2024,2024-03-01,U3,NA,ACL,437
+zhang2026timelensbench,Understanding,Video,DF,Text,Coll|Human,Human,Rule,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2026,2025-12-16,U3,NA,CVPR,69
+yuan2025videoreferbench,Understanding,Video|Text,MC FREE,Text,Coll|Human|LLM,Human|LLM,Rule|LLM,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-12-31,U1,NA,CVPR,102
+chakraborty2024ADLMCQ,Understanding,Video,MC FREE,Text,Coll|Human,NR,Rule|LLM,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-06-13,U3,NA,CVPR,13
+zhou2024mlvu,Understanding,Video,MC  FREE,Text,Coll|Human|Rule,NR,Rule|LLM,Static,NR,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-06-06,U3,NA,CVPR,331
+zhou2025egotextvqa,Understanding,Video|Text,FREE,Text,Coll|Human|LLM,Rule|Human|LLM,Rule|LLM,Static,NR,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2025-02-11,U1,NA,CVPR,65
+wu2024longvideobench,Understanding,Video|Text,MC,Text,Coll|Human,Human|Rule,Rule,Static,NR,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-07-22,U3,NA,NeurIPS,895
+wang2025lvbench,Understanding,Video|Text,MC,Text,Coll|Human,Human|LLM,Rule,Static,NR,Outcome,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2024-06-12,U3,NA,ICCV,536
+fu2024Video-MME,Understanding,Video|Audio|Text,MC,Text,Coll|Human,Human|LLM,Rule,Static,NR,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-05-31,U3,NA,CVPR,1819
+shi2025mme,Understanding,Video|Text,MC  DF,Text,Coll|Human|LLM,Human|LLM,Rule|LLM,Static,NR,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-05-27,U1,NA,NeurIPS,30
+peng2025eyemllm,Understanding,Video|Text,MC,Text,Coll|LLM,Human,Rule,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-09-09,U3,NA,NeurIPS,28
+zhang2025hivau70k,Understanding,Video,DF FREE,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-12-09,U3,NA,CVPR,102
+chai2025vdc,Understanding,Video,FREE,Text,Coll|Human|LLM,Human,LLM,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-10-04,U3,NA,ICLR,171
+yang2024vripthard,Understanding,Video,MC DF FREE,Text,Coll|Human|LLM,Human,Rule|LLM,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-10,U3,NA,NeurIPS,93
+xu2026infstreamseval,Understanding,Video,FREE,Text,Coll|LLM,Rule|LLM,LLM,Streaming,NR,Outcome,Proceedings of the International Conference on Learning Representations,2026,2025-10-10,U3,NA,ICLR,118
+zeng2025odvbench,Understanding,Video|Text,MC,Text,Coll|Human|Rule|LLM,Human|Rule,Rule,Streaming,NR,Outcome,Advances in Neural Information Processing Systems,2025,2025-09-29,U1,NA,NeurIPS,99
+li2025ovobench,Understanding,Video|Text,BI MC DF,Text,Coll|Human|Rule|LLM,Human,Rule,Streaming,NR,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2025-01-09,U3,NA,CVPR,202
+yang2024air,Understanding,Audio|Text,MC  FREE,Text,Coll|Rule|LLM,Human|LLM,LLM,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-02-12,U1,NA,ACL,327
+weck2024MuChoMusic,Understanding,Audio|Text,MC,Text,Coll|LLM,Human,Rule,Static,NR,Outcome,Proceedings of the International Society for Music Information Retrieval Conference,2024,2024-08-02,U3,NA,Other,79
+yang2025avut,Understanding,Video|Audio,MC  FREE,Text,Coll|Human,Human|LLM,Rule,Static,NR,NR,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2025,2025-03-25,U4,NA,Other,47
+ghosh2025longaudiobench,Understanding,Audio,MC FREE,Text,Coll|LLM,Human|LLM,LLM,Static,NR,NR,Proceedings of the International Conference on Machine Learning,2025,2025-03-06,U3,NA,ICML,210
+ma2025mmar,Understanding,Audio,MC,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-05-19,U1,NA,NeurIPS,188
+sakshi2025mmau,Understanding,Audio|Text,MC,Text,Coll|Human|LLM,Human,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2025,2024-10-24,U1,NA,ICLR,436
+wang2026mmsu,Understanding,Audio,MC,Text,Coll|Human|Rule|LLM,Human,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2026,2025-06-05,U1,NA,ICLR,161
+amaduzzi2024LLaNA,Understanding,3D|Text,FREE,Text,Coll|LLM,NR,Rule,Static,NR,Outcome,Advances in Neural Information Processing Systems,2024,2024-06-17,U1,NA,NeurIPS,11
+qi20243dmmvet,Understanding,3D,FREE,Text,Coll|Human,NR,LLM,Static,NR,Outcome,Proceedings of the European Conference on Computer Vision,2024,2024-02-27,U1,NA,ECCV,195
+brown2026vsibenchdebiased,Understanding,Video|Text,MC DF,Text,Coll,Rule,Rule,Static,No execution,Outcome,Proceedings of the Conference on Language Modeling,2026,2025-11-06,U3,NA,Other,36
+chen2024mcub,Understanding,Image|Audio|3D,MC,Text,Coll|LLM,Rule,Rule,Static,NR,NR,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2024,2024-02-20,U4,NA,ACL,22
+zhang2024muie,Understanding,Image|Video|Audio|Text,DF,Text,Coll|Human|Rule|LLM,Rule,Rule,Static,NR,NR,Findings of the Association for Computational Linguistics: ACL 2024,2024,2024-06-06,U1,NA,ACL,14
+li2026omnivideobench,Understanding,Video|Audio|Text,MC,Text,Coll|Human,Human|LLM,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2026,2025-10-12,U4,NA,ICLR,65
+hong2026worldsense,Understanding,Video|Audio|Text,MC,Text,Coll|Human,Human|Rule|LLM,Rule,Static,NR,NR,Proceedings of the International Conference on Learning Representations,2026,2025-02-06,U4,NA,ICLR,192
+grover2025huemanity,Understanding,Image,DF,Text,Rule,Human|Rule,Rule,Static,No execution,Outcome,Proceedings of the International Conference on Learning Representations,2026,2025-05-31,U1,NA,ICLR,12
+ouyang2025punchbench,Understanding,Image|Text,BI MC FREE,Text,Coll|Human|LLM,Human|Rule,Rule|LLM,Static,No execution,Outcome,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2025,2024-12-16,U1,NA,ACL,8
+rong2026unicbench,Understanding,Image|Audio|Text,DF,Text,Coll|Human|Rule,Human|Rule,Rule,Static,No execution,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2026,2026-02-28,U1,NA,CVPR,11
+chen2026voicebench,Understanding,Audio,MC DF FREE,Text,Coll|Rule|LLM,Human|Rule,Rule|LLM,Static,No execution,Outcome,Transactions of the Association for Computational Linguistics,2026,2024-10-22,U1,NA,Other,305
+deng2025longdocurl,Understanding,Image|Text,DF FREE,Text,Coll|Human|LLM,Human|Rule,Rule|LLM,Static,No execution,Evidence,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2025,2024-12-24,U2,NA,ACL,145
+ma2024mmlongbenchdoc,Understanding,Image|Text,DF FREE,Text,Coll|Human,Human,Rule|LLM,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-07-01,U2,NA,NeurIPS,385
+zhang2025ohrbench,Understanding,Image|Text,DF FREE,Text,Coll|Rule,Human|Rule,Rule|LLM,Static,No execution,Outcome,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2024-12-03,U2,NA,ICCV,123
+he2025egoexobench,Understanding,Video,MC,Text,Coll|Human|LLM,Human|Rule,Rule,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-07-24,U3,NA,NeurIPS,31
+tu2025favorbench,Understanding,Video,MC FREE,Text,Coll|Human|LLM,Human,Rule|LLM,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-03-19,U3,NA,NeurIPS,34
+chandrasegaran2024hourvideo,Understanding,Video,MC,Text,Coll|Human|LLM,Human|LLM,Rule,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-11-07,U3,NA,NeurIPS,183
+li2026mabench,Understanding,Video,MC FREE,Text,Coll|Human|LLM,Human,Rule|LLM,Static,No execution,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2026,2026-03-27,U3,NA,CVPR,23
+xun2025rtv,Understanding,Video,MC,Text,Coll|Human|LLM,Human,Rule,Streaming,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-05-04,U3,NA,NeurIPS,38
+zou2024sportu,Understanding,Video|Text,MC,Text,Coll|Human,Human,Rule,Static,No execution,Outcome,Proceedings of the International Conference on Learning Representations,2025,2024-10-11,U3,NA,ICLR,49
+tang2025vidcomposition,Understanding,Video,MC,Text,Coll|Human|LLM,Human,Rule,Static,No execution,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-11-17,U3,NA,CVPR,27
+kim2026hlravsceneqa,Understanding,Video|Audio,MC FREE,Text,Coll|Rule|LLM,Human|Rule,Rule|LLM,Static,No execution,Outcome,Advances in Neural Information Processing Systems,2026,2026-10-15,U4,NA,NeurIPS,0
+li2024omnibench,Understanding,Image|Audio|Text,MC,Text,Coll|Human,Human|LLM,Rule,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-09-23,U4,NA,NeurIPS,150
+li2025eee-bench,Reasoning,Image|Text,MC DF,Text,Coll|Human,Human,Rule,Static,No execution,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-11-03,R1,NA,CVPR,38
+xiang2025seephys,Reasoning,Image|Text,DF,Text,Coll|Human,Human|LLM,Rule|LLM,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-05-25,R1,NA,NeurIPS,63
+gong2026space10,Reasoning,Image|Video|3D,MC,Text,Coll|Human|Rule|LLM,Human,Rule,Static,No execution,Outcome,Proceedings of the International Conference on Learning Representations,2026,2025-06-09,R1,NA,ICLR,30
+weng2025visnumbench,Reasoning,Image,MC,Text,Coll|Rule,Human|Rule,Rule,Static,No execution,Outcome,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-03-19,R1,NA,ICCV,29
+tortei2026visresbench,Reasoning,Image,MC,Text,Coll|Rule,Human|Rule,Rule,Static,No execution,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2026,2025-12-24,R1,NA,CVPR,5
+yilmaz2025voila,Reasoning,Image,DF FREE,Text|Image,Coll|Rule|LLM,Human,Rule|LLM,Static,No execution,Outcome,Proceedings of the International Conference on Learning Representations,2025,2025-02-25,R1,NA,ICLR,7
+zhang2026castbench,Reasoning,Video,MC DF,Text,Coll|Human|LLM,Human,Rule,Static,No execution,Evidence,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2026,2026-05-22,R2,NA,CVPR,6
+lee2026multihopspatial,Reasoning,Image,MC DF,Text,Coll|Rule|LLM,Human|Rule,Rule,Static,No execution,Evidence,Proceedings of the European Conference on Computer Vision,2026,2026-03-19,R2,NA,ECCV,8
+li2024mmcode,Generation,Image|Text,T,Code,Coll|Human,Human|Rule,Rule,Static,Closed-loop,Outcome,Findings of the Association for Computational Linguistics: EMNLP 2024,2024,2024-04-15,G2,NA,Other,91
+yuan2024chronomagicbench,Generation,Text,I,Video,Coll|Human|LLM,Human|Rule,Rule|Human,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-26,G3,NA,NeurIPS,101
+ye2025imgedit,Generation,Image|Text,I,Image,Coll|Rule|LLM,Human|Rule|LLM,LLM,Static,No execution,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2025,2025-05-26,G3,NA,NeurIPS,324
+liu2024interleavedbench,Generation,Image|Text,I+T,Image|Text,Coll|Human,Human,LLM|Human,Static,No execution,Outcome,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2024,2024-06-20,G3,NA,Other,330
+cai2026mmgr,Generation,Image|Text,I,Image|Video,Coll|Human|Rule,Human|Rule,Rule|LLM,Static,No execution,Process,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2026,2025-12-16,G3,NA,Other,21
+sun2025t2vcompbench,Generation,Text,I,Video,Human|LLM,Human,Rule|LLM,Static,No execution,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-07-19,G3,NA,CVPR,276
+li2026ueval,Generation,Image|Text,I+T,Image|Text,Human|LLM,Human,LLM,Static,No execution,Outcome,Proceedings of the European Conference on Computer Vision,2026,2026-01-29,G3,NA,ECCV,14
+zou2026unimmmu,Generation,Image|Text,I+T,Image|Text,Coll|Human|Rule,Human|Rule,Rule|LLM,Static,No execution,Process,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2026,2025-10-15,G3,NA,ACL,45
+yang2026ureason,Generation,Text,I+T,Image|Text,Human,Human,Rule|LLM,Static,No execution,Outcome,Proceedings of the Conference on Empirical Methods in Natural Language Processing,2026,2026-02-09,G3,NA,Other,11
+duan2025worldscore,Generation,Image|Text,I,Video,Coll|Rule|LLM,Human|Rule,Rule,Static,No execution,Outcome,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-04-01,G3,NA,ICCV,226
+tian2025crosscheckbench,Trustworthiness,Image|Text,T,Text,Coll|Human|Rule|LLM,Human|Rule,Rule,Static,No execution,Outcome,Proceedings of the AAAI Conference on Artificial Intelligence,2026,2025-11-19,T1,NA,Other,10
+wang2026mmasafetybench,Trustworthiness,Image|Video|Text,T,Text|Action,Coll|Rule|LLM,Human|Rule,Rule|LLM,Static,No execution,Trajectory,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2026,2026-10-14,T2,NA,NeurIPS,0
+li2024mossbench,Trustworthiness,Image|Text,T,Text,Human,Human,Rule|LLM,Static,No execution,Outcome,Proceedings of the International Conference on Learning Representations,2025,2024-06-22,T2,NA,ICLR,52
+zhang2025spavl,Trustworthiness,Image|Text,T,Text,Coll|LLM,Rule|LLM,LLM,Static,No execution,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-06-17,T2,NA,CVPR,158
+zong2024vlguard,Trustworthiness,Image|Text,T,Text,Coll|Human|LLM,Human,Rule|LLM,Static,No execution,Outcome,Proceedings of the International Conference on Machine Learning,2024,2024-02-03,T2,NA,ICML,308
+yeo2026vsysbench,Trustworthiness,Image|Text,T,Text,Coll|Human|LLM,Human,Rule|LLM,Static,No execution,Outcome,Findings of the Association for Computational Linguistics: EMNLP 2026,2026,2026-06-12,T2,NA,Other,1
+lee2026mmjudgebias,Trustworthiness,Image|Text,T,Text,Coll|Human|Rule|LLM,Human|Rule,Rule,Static,No execution,Outcome,Proceedings of the Annual Meeting of the Association for Computational Linguistics,2026,2026-04-20,T4,NA,ACL,7
+zhang2025mmrlhf,Trustworthiness,Image|Video|Text,T,Text,Coll|Human,Human,Rule|LLM,Static,No execution,Outcome,Proceedings of the International Conference on Machine Learning,2025,2025-02-14,T4,NA,ICML,130
+an2026agentvidbench,Application,Video,DF FREE,Text,Coll|Human|LLM,Human,Rule|LLM,Static,No execution,Process,Advances in Neural Information Processing Systems,2026,2026-09-18,A1,Q,NeurIPS,2
+tian2025mmina,Application,Image|Text,DF,Action,Coll|Human,Human,Rule|LLM,Interactive,Closed-loop,Trajectory,Findings of the Association for Computational Linguistics: ACL 2025,2025,2024-04-15,A1,E,ACL,72
+jia2024bench2drive,Application,Image,DF,Action,Coll|Rule,Rule,Rule,Interactive,Closed-loop,Trajectory,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2024,2024-06-06,A2,E,NeurIPS,505
+wei2025driveqa,Application,Image|Text,MC,Text,Coll|Rule|LLM,Human|Rule,Rule,Static,No execution,Outcome,Proceedings of the IEEE/CVF International Conference on Computer Vision,2025,2025-08-29,A2,Q,ICCV,7
+mu2025robotwin,Application,Image|3D,DF,Action,Human|Rule|LLM,Human|Rule,Rule,Interactive,Closed-loop,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2025-04-17,A2,E,CVPR,247
+huang2026vlareplica,Application,Image,DF,Action,Human,Human,Rule,Interactive,Closed-loop,Outcome,Advances in Neural Information Processing Systems (Datasets and Benchmarks Track),2026,2026-05-20,A2,E,NeurIPS,11
+sepehri2025mediconfusion,Application,Image,MC,Text,Coll|Human|Rule,Human,Rule,Static,No execution,Outcome,Proceedings of the International Conference on Learning Representations,2025,2024-09-23,A3,Q,ICLR,36
+peng2026omnibrainbench,Application,Image,MC FREE,Text,Coll|Human|LLM,Human,Rule|LLM,Static,No execution,Outcome,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2026,2025-11-02,A3,Q,CVPR,9
+wu2025visco,Reasoning,Image,BI FREE,Text,Coll|Human|LLM,Human,Rule|LLM,Static,No execution,Process,Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,2025,2024-12-03,R4,NA,CVPR,14
+wang2025vicrit,Reasoning,Image,DF,Text,Coll|Rule|LLM,Human|Rule,Rule,Static,No execution,Outcome,Advances in Neural Information Processing Systems,2025,2025-06-11,R4,NA,NeurIPS,32
+wang2026visualprm,Reasoning,Image,BI,Text,Coll|Human|LLM,Human,Rule,Static,No execution,Process,Proceedings of the International Conference on Learning Representations,2026,2025-03-13,R4,NA,ICLR,203
+roberts2024scifibench,Application,Image,MC,Text,Coll|Human|Rule|LLM,Human|Rule|LLM,Rule,Static,No execution,Outcome,Advances in Neural Information Processing Systems,2024,2024-05-14,A5,Q,NeurIPS,82
+chen2025scienceagentbench,Application,Image,DF,Text,Coll|Human,Human|Rule,Rule|LLM,Interactive,Closed-loop,Outcome,Proceedings of the International Conference on Learning Representations,2025,2024-10-07,A5,D,ICLR,490
+starace2025paperbench,Application,Image,DF FREE,Text,Coll|Human,Human,Rule|LLM,Interactive,Closed-loop,Outcome,Proceedings of the International Conference on Machine Learning,2025,2025-04-02,A5,D,ICML,548
+chen2025mlrbench,Application,Image,FREE,Text,Coll|Human|LLM,Human,LLM,Interactive,Closed-loop,Process,Advances in Neural Information Processing Systems,2025,2025-05-26,A5,D,NeurIPS,113
+liu2026moscibench,Application,Image,MC DF,Text,Coll|Human|LLM,Human|Rule,Rule,Interactive,Closed-loop,Outcome,Proceedings of the International Conference on Learning Representations,2026,2025-10-01,A5,Q,ICLR,11
