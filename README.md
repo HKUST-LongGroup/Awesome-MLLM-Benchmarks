@@ -10,6 +10,7 @@ If you have any additions, corrections, or suggestions, please feel free to open
 
 ## News
 
+- **[2026-12]** Added newly accepted **AAAI 2027** multimodal benchmarks (**FLEX**, **IChart2Code**, **DashArena**, **ORIE-Bench (MorEdit)**, **WRBench**, **AV-SafetyBench**, and **S³E**) to the updated arXiv preprint and repository tables (marked `AAAI 2027`; the reproducible CSVs under [`data/`](data/) preserve the frozen 358-suite 2024–2026 statistical audit corpus).
 - **[2026-11]** Major survey update! Expanded the repository to **358 peer-reviewed multimodal benchmarks (2024–2026)** across **5 evaluation pillars** and **22 subcategories** (`U1–U4`, `R1–R4`, `G1–G3`, `T1–T4`, `A1–A7`), along with reproducible corpus CSVs and the full supplementary taxonomy directory under [`data/`](data/). The earlier 2023–2024 list (215 entries) is preserved in [`ARCHIVE_2024.md`](ARCHIVE_2024.md).
 - **[2024-09]** Initial release of our survey paper ([arXiv:2409.18142](https://arxiv.org/abs/2409.18142)) and benchmark list.
 
@@ -45,7 +46,7 @@ If you find this survey or benchmark collection helpful, please consider citing 
 ```bibtex
 @article{li2024survey,
   title={A Survey on Multimodal Benchmarks: In the Era of Large AI Models},
-  author={Li, Lin and Shao, Yihan and Chen, Guikun and Shi, Haochen and Lei, Jiaming and Xiao, Jun and Shi, Hanrong and Chen, Long},
+  author={Li, Lin and Shao, Yihan and Chen, Guikun and Shi, Haochen and Lei, Jiaming and Shi, Hanrong and Xiao, Jun and Chen, Long},
   journal={arXiv preprint arXiv:2409.18142},
   year={2024}
 }
@@ -91,6 +92,7 @@ Evaluates perceptual and contextual comprehension across single instances, multi
 
 | # | Benchmark | Venue | Modality | Output | Eval | Links |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
+| 0 | **FLEX** *(New)* — Beyond Routing Saturation: A Long-Horizon Class-Incremental Perspective on Expert Routing in Multimodal Continual Instruction Tuning | AAAI 2027 | Image / Text | `MC DF` | `Rule` | [arXiv](https://arxiv.org/abs/2608.01437) |
 | 1 | **HueManity** — HueManity: Probing Fine-Grained Visual Perception in MLLMs | ICLR 2026 | Image | `DF` | `Rule` | [📄 Paper](https://doi.org/10.1007/978-3-032-31930-2_13) · [arXiv](https://arxiv.org/abs/2506.03194) |
 | 2 | **MME-Emotion** — MME-Emotion: A Holistic Evaluation Benchmark for Emotional Intelligence in Multimodal Large Language Models | ICLR 2026 | Video | `DF` | `Rule/LLM` | [📄 Paper](https://iclr.cc/virtual/2026/poster/10007409) · [arXiv](https://arxiv.org/abs/2508.09210) |
 | 3 | **MMSU** — MMSU: A Massive Multi-task Spoken Language Understanding and Reasoning Benchmark | ICLR 2026 | Audio | `MC` | `Rule` | [📄 Paper](https://proceedings.iclr.cc/paper_files/paper/2026/hash/34e278fbbd7d6d7d788c98065988e1a9-Abstract-Conference.html) · [arXiv](https://arxiv.org/abs/2506.04779) · [💻 Code](https://github.com/dingdongwang/MMSU) |
@@ -329,6 +331,8 @@ Evaluates pure multimodal synthesis across constrained/creative verbal output, v
 
 | # | Benchmark | Venue | Modality | Output | Eval | Links |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
+| 0 | **IChart2Code** *(New)* — IChart2Code: Benchmarking Multimodal Large Language Models for Interactive Chart Code Generation | AAAI 2027 | Image / Text | `T` | `Rule/LLM` | [arXiv](https://arxiv.org/abs/2609.32413) |
+| 0b | **DashArena** *(New)* — DashArena: Benchmarking LLMs on Interactive Analytic Dashboard Generation | AAAI 2027 | Image / Text | `T` | `Rule/LLM` | [arXiv](https://arxiv.org/abs/2608.10567) |
 | 1 | **BlenderBench** — Vision-as-Inverse-Graphics Agent via Interleaved Multimodal Reasoning | ECCV 2026 | Image | `T` | `Rule/LLM` | [📄 Paper](https://doi.org/10.1007/978-3-032-37464-6_30) · [arXiv](https://arxiv.org/abs/2601.11109) |
 | 2 | **ChartEdit** — ChartEdit: How Far Are MLLMs From Automating Chart Analysis? Evaluating MLLMs' Capability via Chart Editing | ACL Findings 2025 | Image / Text | `T` | `Rule/LLM/Human` | [📄 Paper](https://doi.org/10.18653/v1/2025.findings-acl.185) · [arXiv](https://arxiv.org/abs/2505.11935) · [💻 Code](https://github.com/xxlllz/ChartEdit) |
 | 3 | **ChartMimic** — ChartMimic: Evaluating LMM's Cross-Modal Reasoning Capability via Chart-to-Code Generation | ICLR 2025 | Image | `T` | `Rule/LLM` | [📄 Paper](https://proceedings.iclr.cc/paper_files/paper/2025/hash/42806406dd99e30c3796bc98b2670fa2-Abstract-Conference.html) · [arXiv](https://arxiv.org/abs/2406.09961) |
@@ -342,6 +346,8 @@ Evaluates pure multimodal synthesis across constrained/creative verbal output, v
 
 | # | Benchmark | Venue | Modality | Output | Eval | Links |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
+| 0 | **WRBench** *(New)* — Current World Models Lack a Persistent State Core | AAAI 2027 | Video / Text | `I` | `Rule/LLM` | [arXiv](https://arxiv.org/abs/2606.20545) · [💻 Code](https://github.com/JinPLu/WRBench) |
+| 0b | **ORIE-Bench (MorEdit)** *(New)* — Ordinally Referenced Image Editing: ORIE-Bench and the MorEdit Verification-Guided Agent | AAAI 2027 | Image / Text | `I` | `Rule/LLM` | [📄 Page](https://xiaohaoyanglei.github.io/#pub-moredit) · [🤗 Data](https://huggingface.co/datasets/XIAOHAOYANG/MOREdit-e8-test-718-plus-m48) |
 | 1 | **Full-Duplex-Bench v1.5** — Full-Duplex-Bench v1.5: Evaluating Overlap Handling for Full-Duplex Speech Models | ICASSP 2026 | Audio | `A` | `Rule/LLM` | [📄 Paper](https://doi.org/10.1109/icassp55912.2026.11463576) · [arXiv](https://arxiv.org/abs/2507.23159) |
 | 2 | **Full-Duplex-Bench-v2** — Full-Duplex-Bench-v2: A Multi-Turn Evaluation Framework for Duplex Dialogue Systems with an Automated Examiner | ACL 2026 | Audio | `A` | `LLM` | [📄 Paper](https://doi.org/10.18653/v1/2026.acl-short.4) · [arXiv](https://arxiv.org/abs/2510.07838) |
 | 3 | **KnowGen** — Gen-Searcher: Reinforcing Agentic Search for Image Generation | NeurIPS 2026 | Text | `I` | `LLM` | [📄 Paper](https://neurips.cc/virtual/2026/poster/153355) · [arXiv](https://arxiv.org/abs/2603.28767) |
@@ -392,6 +398,7 @@ Evaluates hallucination and factual grounding, safety alignment/calibration/unle
 
 | # | Benchmark | Venue | Modality | Output | Eval | Links |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
+| 0 | **AV-SafetyBench** *(New)* — AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation | AAAI 2027 | Text / Video / Audio | `AV` | `LLM/Human` | [arXiv](https://arxiv.org/abs/2609.06991) |
 | 1 | **MMA-SafetyBench** — MMA-SafetyBench: A Benchmark for Multimodal Agent Safety Evaluation | NeurIPS (D&B) 2026 | Image / Video / Text | `T` | `Rule/LLM` | [📄 Paper](https://arxiv.org/abs/2610.19384) |
 | 2 | **MoHoBench** — MoHoBench: Assessing Honesty of Multimodal Large Language Models via Unanswerable Visual Questions | AAAI 2026 | Image | `T` | `Rule/LLM` | [📄 Paper](https://doi.org/10.1609/aaai.v40i34.40159) · [arXiv](https://arxiv.org/abs/2507.21503) · [💻 Code](https://github.com/yanxuzhu/MoHoBench) |
 | 3 | **SafeBench** — SafeBench: A Safety Evaluation Framework for Multimodal Large Language Models | IJCV 2026 | Image | `T` | `LLM` | [📄 Paper](https://doi.org/10.1007/s11263-025-02613-1) · [arXiv](https://arxiv.org/abs/2410.18927) |
@@ -411,6 +418,7 @@ Evaluates hallucination and factual grounding, safety alignment/calibration/unle
 
 | # | Benchmark | Venue | Modality | Output | Eval | Links |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
+| 0 | **S³E** *(New)* — Latent Semantic Stress in Behaviorally Correct Vision-Language Decisions | AAAI 2027 | Image / Text | `T` | `Rule` | [arXiv](https://arxiv.org/abs/2612.01531) |
 | 1 | **MM-SpuBench** — MM-SpuBench: Towards Better Understanding of Spurious Biases in Multimodal LLMs | KDD 2026 | Image / Text | `T` | `Rule` | [📄 Paper](https://doi.org/10.1145/3770854.3785678) · [arXiv](https://arxiv.org/abs/2406.17126) |
 | 2 | **AesBiasBench** — AesBiasBench: Evaluating Bias and Alignment in Multimodal Language Models for Personalized Image Aesthetic Assessment | EMNLP 2025 | Image | `T` | `Rule` | [📄 Paper](https://doi.org/10.18653/v1/2025.emnlp-main.386) · [arXiv](https://arxiv.org/abs/2509.11620) |
 | 3 | **Jailbreak-AudioBench** — Jailbreak-AudioBench: In-Depth Evaluation and Analysis of Jailbreak Threats for Large Audio Language Models | NeurIPS (D&B) 2025 | Audio | `T` | `LLM` | [📄 Paper](https://doi.org/10.52202/085713-0361) · [arXiv](https://arxiv.org/abs/2501.13772) |
