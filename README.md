@@ -275,7 +275,7 @@ Evaluates multimodal inference across outcome-based reasoning, visually grounded
 | 49 | **Visual CoT** — Visual CoT: Advancing Multi-Modal Language Models with a Comprehensive Dataset and Benchmark for Chain-of-Thought Reasoning | NeurIPS (D&B) 2024 | Image / Text | `DF FREE` | `Rule/LLM` | [📄 Paper](https://doi.org/10.52202/079017-0275) · [arXiv](https://arxiv.org/abs/2403.16999) · [💻 Code](https://github.com/deepcs233/Visual-CoT) |
 | 50 | **VisualWebBench** — VisualWebBench: How Far Have Multimodal LLMs Evolved in Web Page Understanding and Grounding? | COLM 2024 | Image | `MC DF FREE` | `Rule` | [📄 Paper](https://openreview.net/forum?id=egVSgtJJAx) · [arXiv](https://arxiv.org/abs/2404.05955) · [💻 Code](https://github.com/VisualWebBench/VisualWebBench) |
 
-### R2: Visually Grounded Reasoning (Grounded References) (9)
+### R2: Visually Grounded Reasoning (Grounded References) (10)
 
 | # | Benchmark | Venue | Modality | Output | Eval | Links |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -288,6 +288,7 @@ Evaluates multimodal inference across outcome-based reasoning, visually grounded
 | 7 | **ReasonVOS** — One Token to Seg Them All: Language Instructed Reasoning Segmentation in Videos | NeurIPS 2024 | Video | `DF` | `Rule` | [📄 Paper](https://doi.org/10.52202/079017-0219) · [arXiv](https://arxiv.org/abs/2409.19603) · [💻 Code](https://github.com/showlab/VideoLISA) |
 | 8 | **ReVOS** — VISA: Reasoning Video Object Segmentation via Large Language Models | ECCV 2024 | Video | `DF` | `Rule` | [📄 Paper](https://doi.org/10.1007/978-3-031-72633-0_6) · [arXiv](https://arxiv.org/abs/2407.11325) · [💻 Code](https://github.com/cilinyan/VISA) |
 | 9 | **ScanReason** — ScanReason: Empowering 3D Visual Grounding with Reasoning Capabilities | ECCV 2024 | 3D / Text | `DF FREE` | `Rule` | [📄 Paper](https://doi.org/10.1007/978-3-031-73242-3_9) · [arXiv](https://arxiv.org/abs/2407.01525) · [💻 Code](https://github.com/ZCMax/ScanReason) |
+| 10 | **ViRA-Bench** — ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization | arXiv 2026 | Image / Text | `DF` | `Rule` | [📄 Paper](https://arxiv.org/abs/2611.21605) · [Code](https://github.com/huawei-lin/ViRA) · [HF](https://huggingface.co/datasets/huaweilin/ViRA-Bench) |
 
 ### R3: Chain-of-Thought & Process Reasoning (Solution Traces) (3)
 
